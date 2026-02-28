@@ -1,0 +1,62 @@
+#include<stdio.h>
+int main()
+{
+    char a;
+    scanf("%c",&a);
+    if(a=="vertebrado")
+    {
+        scanf("%c",&a);
+        if(a=="ave")
+        {
+            scanf("%c",&a);
+            if(a=="carnivoro")
+            {
+                printf("aguia");
+            }
+            else
+            {
+                printf("pomba");
+            }
+        }
+        else if(a=="mamifero")
+        {
+            scanf("%c",&a);
+            if(a=="onivoro")
+            {
+                printf("homem");
+            }
+            else
+            {
+                printf("vaca");
+            }
+        }
+    }
+    else if(a=="invertebrado")
+    {
+        scanf("%c",&a);
+        if(a=="inseto")
+        {
+            scanf("%c",&a);
+            if(a=="hematofago")
+            {
+                printf("pulga");
+            }
+            else
+            {
+                printf("lagarta");
+            }
+        }
+        else if(a=="anelideo")
+        {
+            scanf("%c",&a);
+            if(a=="hematofago")
+            {
+                printf("sanguessuga");
+            }
+            else
+            {
+                printf("minhoca");
+            }
+        }
+    }
+}

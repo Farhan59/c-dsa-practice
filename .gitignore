@@ -3,3 +3,5 @@
 *.zip 
 *.save-failed 
 *.onetoc2 
+*.o 
+*.exe 
